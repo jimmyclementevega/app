@@ -1,0 +1,10 @@
+C:\proyecto_actividad\mi_primeraapp\mi_primeraapp\bin\Debug\mi_primeraapp.exe.config
+C:\proyecto_actividad\mi_primeraapp\mi_primeraapp\bin\Debug\mi_primeraapp.exe
+C:\proyecto_actividad\mi_primeraapp\mi_primeraapp\bin\Debug\mi_primeraapp.pdb
+C:\proyecto_actividad\mi_primeraapp\mi_primeraapp\obj\Debug\mi_primeraapp.csproj.AssemblyReference.cache
+C:\proyecto_actividad\mi_primeraapp\mi_primeraapp\obj\Debug\mi_primeraapp.Form1.resources
+C:\proyecto_actividad\mi_primeraapp\mi_primeraapp\obj\Debug\mi_primeraapp.Properties.Resources.resources
+C:\proyecto_actividad\mi_primeraapp\mi_primeraapp\obj\Debug\mi_primeraapp.csproj.GenerateResource.cache
+C:\proyecto_actividad\mi_primeraapp\mi_primeraapp\obj\Debug\mi_primeraapp.csproj.CoreCompileInputs.cache
+C:\proyecto_actividad\mi_primeraapp\mi_primeraapp\obj\Debug\mi_primeraapp.exe
+C:\proyecto_actividad\mi_primeraapp\mi_primeraapp\obj\Debug\mi_primeraapp.pdb
